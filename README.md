@@ -8,13 +8,14 @@ Arbre XML
 
 
 releve  (@RIB)
+
                ├── dateReleve
 
-               ├── solde
+                      ├── solde
 
-               └── operations  (@dateDebut, @dateFin)
+                              └── operations  (@dateDebut, @dateFin)
 
-                └── operation +  (@type, @date, @montant, @description)
+                                        └── operation +  (@type, @date, @montant, @description)
 
 
 
