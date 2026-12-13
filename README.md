@@ -3,7 +3,7 @@ Arbre XML     DTD    XML    XSL   HTML
 
 
 
-Arbre XML
+## Arbre XML
 
 
 
@@ -19,5 +19,13 @@ releve  (@RIB)
 
 
 
+
+
+
+
+
+
+## Le total des opérations de débit et le total des opérations de crédit.
+![Releve_de_compte] (Releve_de_compte.PNG)
 
     
