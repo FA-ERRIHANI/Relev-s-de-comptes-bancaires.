@@ -26,6 +26,6 @@ releve  (@RIB)
 
 
 ## Le total des opérations de débit et le total des opérations de crédit.
-![Releve_de_compte] (Releve_de_compte.PNG)
+![Releve_de_compte](Releve_de_compte.PNG)
 
     
