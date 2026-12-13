@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    
+    <xs:element name="releve" type="TReleve"/>
+    
+    <xs:complexType name="TReleve">
+        <xs:sequence>
+            <xs:element name="dateReleve" type="xs:date"/>
+            <xs:element name="solde" type="xs:decimal"/>
+            <xs:element name="operations" type="TOperations"/>
+        </xs:sequence>
+        <xs:attribute name="RIB" type="TRib" use="required"/>
+    </xs:complexType>
+    
+    <xs:complexType name="TOperations">
+        <xs:sequence>
+            <xs:element name="operation" type="TOperation" minOccurs="0" maxOccurs="unbounded"/>
+        </xs:sequence>
+        <xs:attribute name="dateDebut" type="xs:date" use="required"/>
+        <xs:attribute name="dateFin" type="xs:date" use="required"/>
+    </xs:complexType>
+    
+    <xs:complexType name="TOperation">
+        <xs:attribute name="type" type="TType" use="required"/>
+        <xs:attribute name="date" type="xs:date" use="required"/>
+        <xs:attribute name="montant" type="TMontant" use="required"/>
+        <xs:attribute name="description" type="xs:string" use="required"/>
+    </xs:complexType>
+    
+    <xs:simpleType name="TRib">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[0-9]{24}"/>
+        </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:simpleType name="TType">
+        <xs:restriction base="xs:string">
+            <xs:enumeration value="CREDIT"/>
+            <xs:enumeration value="DEBIT"/>
+        </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:simpleType name="TMontant">
+        <xs:restriction base="xs:decimal">
+            <xs:minExclusive value="0"/>
+        </xs:restriction>
+    </xs:simpleType>
+</xs:schema>

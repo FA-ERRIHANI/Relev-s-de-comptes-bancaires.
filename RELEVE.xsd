@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+    <xsl:output method="html" encoding="UTF-8" indent="yes"/>
+    
+    <xsl:template match="/">
+        <html>
+            <head>
+                <meta charset="UTF-8"/>
+                <title>Opérations de crédit</title>
+                <style>
+                    body { font-family: Arial, sans-serif; margin: 30px; }
+                    table { border-collapse: collapse; }
+                    th, td { border: 1px solid #999; padding: 6px 12px; }
+                    th { background: #eee; }
+                    .montant { text-align: right; }
+                </style>
+            </head>
+            <body>
+                <h2>Opérations de crédit - RIB <xsl:value-of select="releve/@RIB"/></h2>
+                <table>
+                    <tr><th>Date</th><th>Description</th><th>Montant</th></tr>
+                    <xsl:for-each select="releve/operations/operation[@type='CREDIT']">
+                        <tr>
+                            <td><xsl:value-of select="@date"/></td>
+                            <td><xsl:value-of select="@description"/></td>
+                            <td class="montant"><xsl:value-of select="@montant"/></td>
+                        </tr>
+                    </xsl:for-each>
+                    <tr>
+                        <th colspan="2">Total des crédits</th>
+                        <td class="montant"><xsl:value-of select="sum(releve/operations/operation[@type='CREDIT']/@montant)"/></td>
+                    </tr>
+                </table>
+            </body>
+        </html>
+    </xsl:template>
+</xsl:stylesheet>
