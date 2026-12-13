@@ -29,6 +29,6 @@ releve  (@RIB)
 ![Relev-s-de-comptes-bancaires](Releve_de_compte.png)
 
 ## les opérations de type CREDIT d’un relevé bancaire.
-![Relev-s-de-comptes-bancaires](opr_de_crd.PNG)
+![Relev-s-de-comptes-bancaires](opr_de_crd.png)
 
     
