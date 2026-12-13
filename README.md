@@ -26,7 +26,7 @@ releve  (@RIB)
 
 
 ## Le total des opérations de débit et le total des opérations de crédit.
-![Relev-s-de-comptes-bancaires](Releve_de_compte.PNG)
+![Relev-s-de-comptes-bancaires](Releve_de_compte.png)
 
 ## les opérations de type CREDIT d’un relevé bancaire.
 ![Relev-s-de-comptes-bancaires](opr_de_crd.PNG)
